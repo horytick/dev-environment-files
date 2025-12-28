@@ -53,5 +53,12 @@ return {
         },
       },
     })
+
+    -- Treesitter 折叠设置
+    vim.opt.foldmethod = "expr"
+    vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+
+    -- 默认不折叠
+    vim.opt.foldlevel = 99
   end,
 }

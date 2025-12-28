@@ -38,6 +38,7 @@ return {
         "prismals",
         "pyright",
         "bashls",
+        "yamlls",
       },
     })
 
@@ -51,6 +52,8 @@ return {
         "eslint_d",
         "shfmt", -- bash formatter
         "shellcheck", -- for bash diagnostics
+        "yamlfmt", -- yaml formatter
+        "yamllint", --yaml lint
       },
     })
   end,
